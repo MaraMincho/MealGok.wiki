@@ -1,7 +1,6 @@
-# Welcome Meal Gok History
 
 
-### Task
+# Task
 
 0.2.0V
 [MealGokTasks.xlsx](https://github.com/MaraMincho/MealGok/files/14398632/MealGokTasks.xlsx)
