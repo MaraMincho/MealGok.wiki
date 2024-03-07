@@ -1,4 +1,7 @@
 
+# Post
+
+[어플리케이션의 종료 시나리오](https://github.com/MaraMincho/MealGok/wiki/어플리케이션의-종료-시나리오-작성)
 
 # Task
 
